@@ -1,0 +1,10 @@
+# Archivos generados por .NET / Visual Studio
+bin/
+obj/
+**/bin/
+**/obj/
+.vs/
+
+# Archivos de usuario de Visual Studio
+*.user
+*.suo
